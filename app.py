@@ -45,11 +45,12 @@
         @media (max-width: 768px) {
             .navbar {
                 flex-direction: column;
-                gap: 1rem;
+                gap: 3rem;
             }
             
+
             .nav-links {
-                gap: 1rem;
+                gap: 3rem;
             }
         }
     </style>
