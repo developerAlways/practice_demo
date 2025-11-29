@@ -40,6 +40,8 @@
 
         .nav-links a:hover {
             color: #4CAF50;
+            text-decoration: none;
+            transition: color 0.3s ease;
         }
 
         @media (max-width: 768px) {
@@ -51,6 +53,9 @@
 
             .nav-links {
                 gap: 3rem;
+                flex-direction: column;
+
+
             }
         }
     </style>
