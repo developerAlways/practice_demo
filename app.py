@@ -40,7 +40,7 @@
 
         .nav-links a:hover {
             color: #4CAF50;
-            text-decoration: none;
+            text-decoration: underline;
             transition: color 0.3s ease;
         }
 
